@@ -6,7 +6,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Our pitch deck has 47 slides: 12 are the TAM, 9 are logos of companies that once replied to an email, and the product is slide 48.";
+  "47-slide deck: 12 TAM, 9 logos from companies that once replied to an email, and the product is slide 48.";
 
 const MAX_CHARS = 160;
 
